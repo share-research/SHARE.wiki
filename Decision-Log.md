@@ -4,7 +4,7 @@ Why:
 * Github does not have milestones on organization wide project boards
 * We need the ability to do simple 'sprint planning'
 * Labels provide an easy way for filtering from the project board
-* Labels don't sync automatically across linked repositories
+* Custom labels don't sync automatically across linked repositories
 
 How:
 * We will do a one time setup of these 2 labels on all our repositories
