@@ -12,6 +12,7 @@ How:
 ## What: Evaluate the option of not maintaining share-red fork
 
 Why: 
+* share-red fork was originally taken for experimentation purpose only
 * node-red has a high code churn rate and rebasing it everytime with our share-red fork is a complex overhead
 * With v0.20.0 its more modular and we want to leverage that by modularizing our custom nodes and UI changes
 
